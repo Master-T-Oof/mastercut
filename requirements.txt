@@ -1,0 +1,9 @@
+PySide6-Essentials>=6.12
+av>=14
+numpy>=2
+sounddevice>=0.5
+soundfile>=0.13
+Pillow>=11
+pywin32>=308
+# Optional, for automatic captions and "Check my ad" listening to the voice (its model is about 1.6 GB, downloaded on first use):
+# faster-whisper>=1.2

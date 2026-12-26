@@ -1,0 +1,30 @@
+{
+ "brands": [
+  {
+   "brand": "Acme Soap",
+   "product": "Acme bar soap",
+   "offer": "Two bars for one",
+   "briefs": [
+    {
+     "brief_id": "ACM-1",
+     "brief_name": "Morning Routine",
+     "status": "Ready",
+     "format": "Voice-over with fast cuts",
+     "sizes": ["1080x1920 (9x16)"],
+     "concept": "A tired morning turns fresh in one shower.",
+     "brief_details": "",
+     "inspiration_link": "",
+     "production_notes": "",
+     "check_before_client": "",
+     "research_and_sources": "",
+     "script_lines": [
+      {"order": 1, "section": "Hook", "line": "Hook 1", "script_voiceover": "Your soap is lying to you.", "visuals": "Someone sniffs a bar of soap and frowns", "on_screen": ""},
+      {"order": 2, "section": "Hook", "line": "Hook 2", "script_voiceover": "Three showers. Still sleepy.", "visuals": "The same person yawns under the water", "on_screen": ""},
+      {"order": 3, "section": "Body", "line": "Body 1", "script_voiceover": "Acme wakes you up with real mint.", "visuals": "Mint leaves fall past the bar", "on_screen": "REAL MINT"},
+      {"order": 4, "section": "CTA", "line": "CTA", "script_voiceover": "Try Acme today.", "visuals": "Two bars on a clean shelf", "on_screen": "TWO FOR ONE"}
+     ]
+    }
+   ]
+  }
+ ]
+}

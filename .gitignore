@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# your ads, briefs and window layout stay on your PC
+projects/*
+!projects/README.md
+briefs.json
+mastercut/previs_library/
+mastercut/studio/window.ini*
+mastercut/studio/thumbs/
